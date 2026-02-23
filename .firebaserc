@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "testing": "gaara-ai-backend",
+    "default": "gaara-ai-backend"
+  },
+  "targets": {},
+  "etags": {}
+}
